@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+accounts.json
+token_cache.json
+users.json
+devices.json
+clan_state.json
+clan_history.json
+*.log
+.DS_Store
